@@ -16,6 +16,14 @@ Our expertise is primarily in TypeScript and web technologies, crafting elegant 
 
 We're proud FOSS friends, actively contributing to numerous open source projects. We believe in collaborative innovation and the power of shared knowledge.
 
+### 🚀 Open Source Projects
+
+- **[Sondine](https://github.com/Synapsr/sondine)** ([sondine.app](https://sondine.app)) – Local-first auditory memory and bot-free meeting transcription for macOS, with speaker recognition and a local MCP server.
+- **[Louez](https://github.com/Synapsr/Louez)** – Equipment rental platform: inventory, reservations, customers and contracts.
+- **[Pelli Instant](https://github.com/Synapsr/Pelli-Instant)** – AI photo culling for Mac and Windows that runs on your computer.
+- **[Parler](https://github.com/Synapsr/Parler)** – Voice dictation for macOS, Windows and Linux.
+- **[Localify](https://github.com/Synapsr/Localify)** – Stable HTTPS URLs for the apps you run locally.
+
 ### 👥 Our Team
 
 Loan, Mégane, Téo & Lily – the talents behind the magic.
@@ -45,6 +53,14 @@ Notre expertise se situe principalement dans les technologies TypeScript et web,
 ### 🌱 Défenseurs de l'Open Source
 
 Nous sommes fiers d'être des amis du FOSS, contribuant activement à de nombreux projets open source. Nous croyons en l'innovation collaborative et en la puissance du savoir partagé.
+
+### 🚀 Nos Projets Open Source
+
+- **[Sondine](https://github.com/Synapsr/sondine)** ([sondine.app](https://sondine.app)) – Mémoire auditive locale et transcription de réunions sans bot pour macOS, avec reconnaissance des voix et serveur MCP local.
+- **[Louez](https://github.com/Synapsr/Louez)** – Plateforme de location de matériel : inventaire, réservations, clients et contrats.
+- **[Pelli Instant](https://github.com/Synapsr/Pelli-Instant)** – Tri photo par IA pour Mac et Windows, directement sur votre ordinateur.
+- **[Parler](https://github.com/Synapsr/Parler)** – Dictée vocale pour macOS, Windows et Linux.
+- **[Localify](https://github.com/Synapsr/Localify)** – Des URLs HTTPS stables pour vos apps en local.
 
 ### 👥 Notre Équipe
 
