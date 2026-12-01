@@ -16,6 +16,14 @@ Our expertise is primarily in TypeScript and web technologies, crafting elegant 
 
 We're proud FOSS friends, actively contributing to numerous open source projects. We believe in collaborative innovation and the power of shared knowledge.
 
+### 🚀 Open-Source Projects
+
+- **[Sondine](https://github.com/Synapsr/sondine)** ([sondine.app](https://sondine.app)) — Open-source, local-first auditory memory & bot-free meeting transcription for macOS with speaker diarization and a local MCP server (AGPL-3.0).
+- **[Louez](https://github.com/Synapsr/Louez)** — Open-source equipment rental platform.
+- **[Pelli Instant](https://github.com/Synapsr/Pelli-Instant)** — Open-source local AI photo culling for Mac and Windows.
+- **[Parler](https://github.com/Synapsr/Parler)** — Open-source voice dictation app for macOS, Windows and Linux.
+- **[Localify](https://github.com/Synapsr/Localify)** — Stable trusted HTTPS URLs for local apps.
+
 ### 👥 Our Team
 
 Loan, Mégane, Téo & Lily – the talents behind the magic.
@@ -45,6 +53,14 @@ Notre expertise se situe principalement dans les technologies TypeScript et web,
 ### 🌱 Défenseurs de l'Open Source
 
 Nous sommes fiers d'être des amis du FOSS, contribuant activement à de nombreux projets open source. Nous croyons en l'innovation collaborative et en la puissance du savoir partagé.
+
+### 🚀 Projets Open Source
+
+- **[Sondine](https://github.com/Synapsr/sondine)** ([sondine.app](https://sondine.app)) — Mémoire auditive open source et locale par défaut pour macOS : transcription sans bot, séparation des voix et serveur MCP local (AGPL-3.0).
+- **[Louez](https://github.com/Synapsr/Louez)** — Plateforme open source de location de matériel.
+- **[Pelli Instant](https://github.com/Synapsr/Pelli-Instant)** — Tri photo par IA local et open source pour Mac et Windows.
+- **[Parler](https://github.com/Synapsr/Parler)** — Dictée vocale open source pour macOS, Windows et Linux.
+- **[Localify](https://github.com/Synapsr/Localify)** — URLs HTTPS locales stables pour vos apps.
 
 ### 👥 Notre Équipe
 
